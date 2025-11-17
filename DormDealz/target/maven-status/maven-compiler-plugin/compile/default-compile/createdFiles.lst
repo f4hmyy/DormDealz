@@ -1,0 +1,4 @@
+com\mycompany\dormdealz\JakartaRestConfiguration.class
+com\mycompany\dormdealz\resources\JakartaEE10Resource.class
+SellProductServlet.class
+AddToCartServlet.class
